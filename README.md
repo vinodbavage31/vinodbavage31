@@ -1,15 +1,15 @@
 <div align="center">
 
-<a href="https://vinod-portfolio.pages.dev/" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=58A6FF&center=true&vCenter=true&width=500&lines=VINOD+BAVAGE;Data+Scientist;Python+Developer;Web+Developer" alt="Vinod Bavage" />
+<a href="https://vinod-bavage-portfolio.vercel.app/" target="_blank">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=2000&color=58A6FF&center=true&vCenter=true&width=500&lines=VINOD+BAVAGE;Data+Scientist;AI+Engineer;Web+Developer" alt="Vinod Bavage" />
 </a>
 
-### Data Science | Python Development | Web Development
+### Data Science | AI Engineering | Web Development
 
 [![Profile Views](https://komarev.com/ghpvc/?username=vinodbavage31&style=flat-square&color=blueviolet)](https://github.com/vinodbavage31)
 
 <p align="center">
-  <a href="https://vinod-portfolio.pages.dev/" target="_blank">
+  <a href="https://vinod-bavage-portfolio.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-4A90E2?style=for-the-badge&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/vinodbavage/" target="_blank">
@@ -37,28 +37,32 @@
 class Developer:
     def __init__(self):
         self.name = "Vinod Bavage"
-        self.role = ["Data Scientist", "Python Developer", "Web Developer"]
+        self.role = ["Data Scientist", "AI Engineer", "Web Developer"]
         self.location = "Hyderabad, Telangana, IN"
+        self.startup = "VinTech Solutions"
         self.tech_stack = {
+            "ai": ["RAG", "AI Evals", "AI Observability"],
+            "cloud": ["AWS", "Amazon Bedrock"],
             "data_science": ["Machine Learning", "Deep Learning", "EDA"],
             "web_dev": ["React", "TypeScript", "Tailwind CSS"],
-            "backend": ["Python", "SQL", "MongoDB"]
+            "backend": ["Python", "SQL", "PostgreSQL", "MongoDB"]
         }
-        self.projects_built = "10+ websites"
-        
+        self.repositories = "89+"
+        self.real_projects = "50+ (including client work)"
+
     def current_focus(self):
-        return ["Advanced ML", "Model Deployment", "Full-Stack Development"]
+        return ["RAG Systems", "LLM Evaluation", "AI on AWS"]
 
 dev = Developer()
-print(f"Building: {dev.projects_built} and counting...")
+print(f"Shipped: {dev.real_projects} and counting...")
 ```
 
 <div align="center">
 
-Working on personal and real-world data science projects  
-Learning advanced ML, model deployment, and scalable pipelines  
-Building modern web applications with React and TypeScript  
-Open to Data Scientist, ML Engineer, and Python Developer roles
+Building AI systems with RAG and Amazon Bedrock  
+Measuring them with evals and watching them with observability  
+Shipping web platforms for clients with React and TypeScript  
+Open to AI Engineer, Data Scientist, ML Engineer, and Python Developer roles
 
 </div>
 
@@ -69,13 +73,153 @@ Open to Data Scientist, ML Engineer, and Python Developer roles
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,html,css,tailwind,vite,nodejs,express" />
+  <img src="https://img.shields.io/badge/RAG-8A2BE2?style=for-the-badge" alt="RAG"/>
+  <img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=for-the-badge" alt="Amazon Bedrock"/>
+  <img src="https://img.shields.io/badge/AI_Evals-F85D7F?style=for-the-badge" alt="AI Evals"/>
+  <img src="https://img.shields.io/badge/AI_Observability-0A9396?style=for-the-badge" alt="AI Observability"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,html,css,tailwind,vite,nodejs,express" alt="Languages and web"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,mysql,mongodb,postgres,redis,firebase" />
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,mysql,mongodb,postgres,redis,firebase" alt="ML and databases"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,gcp,linux,bash,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,gcp,linux,bash,vscode,postman" alt="Cloud and tools"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=figma,notion,vercel,netlify,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=figma,notion,vercel,netlify,cloudflare" alt="Design and hosting"/>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+## What I Build
+
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### RAG & GenAI
+- Answers grounded in your own data
+- Retrieval pipelines
+- LLM apps on Amazon Bedrock
+
+</td>
+<td width="33%" valign="top">
+
+### Evals & Observability
+- Testing answer quality
+- Tracing model calls
+- Watching cost and latency
+
+</td>
+<td width="33%" valign="top">
+
+### Cloud & Databases
+- AWS and GCP deployment
+- PostgreSQL, MySQL, MongoDB, Redis
+- Docker and CI/CD
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### ML & Deep Learning
+- End-to-end ML pipelines
+- CNNs, RNNs, Transformers
+- Computer vision and NLP
+
+</td>
+<td width="33%" valign="top">
+
+### Python Development
+- APIs and backend services
+- Data pipelines
+- Automation and tooling
+
+</td>
+<td width="33%" valign="top">
+
+### Web Development
+- React and TypeScript apps
+- Responsive UI/UX
+- Full-stack platforms
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## VinTech Solutions
+
+**My startup. We turn client ideas into working products.**
+
+AI Systems &nbsp;•&nbsp; Web Development &nbsp;•&nbsp; Related Tech Services
+
+<a href="mailto:bavagevinod604@gmail.com?subject=Project%20enquiry%20for%20VinTech%20Solutions">
+  <img src="https://img.shields.io/badge/Start_a_Project-F85D7F?style=for-the-badge" alt="Start a project with VinTech Solutions"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## Featured Work
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F85D7F&center=true&vCenter=true&multiline=true&width=800&height=100&lines=89%2B+repositories+and+50%2B+real+projects;Client+websites+and+platforms+built+with+React+%26+TypeScript;Machine+learning+projects+with+live+interfaces" alt="Featured Work" />
+</p>
+
+</div>
+
+A selection of live projects, built with AI-assisted development tools and modern backend services. Click any link to try it.
+
+### AI / ML Applications
+
+| Project | Live |
+|---|---|
+| ITSM Predictive Automation: incident analysis and risk mitigation | [Visit](https://itsm-project-ui.vercel.app/) |
+| Leaf Disease Detection: deep learning with a backend API | [Visit](https://leaf-disease-detection-neon.vercel.app/) |
+
+### Client & Business Platforms
+
+| Project | Live |
+|---|---|
+| Matrubharati: school management platform | [Visit](https://matrubharati.vercel.app/) |
+| Chit Fund Management System | [Visit](https://rajole.vercel.app/) |
+| Cab service website | [Visit](https://akash-b.vercel.app/) |
+| Content creator portfolio | [Visit](https://golden-loki.vercel.app/) |
+
+### Startup Ideas & Experiments
+
+| Project | Live |
+|---|---|
+| Launch My Career: career guidance platform | [Visit](https://launchmycareer.vercel.app/) |
+| Namma Ruchi: food discovery for tier-3 cities | [Visit](https://namma-ruchi-express.vercel.app/) |
+| WE Agency: web development agency concept | [Visit](https://prowebdev.vercel.app/) |
+
+### Portfolios
+
+**Mine:** [Vinod Bavage](https://vinod-bavage-portfolio.vercel.app/) · [About me](https://vinodbavage.vercel.app/)
+
+**Built for job seekers:** [Gorak Patil](https://gorakpatil.vercel.app/) · [Abhijeet J](https://abhijeetj.vercel.app/) · [Shreyas S](https://shreyashs.vercel.app/) · [Revansiddappa](https://revansiddappa.vercel.app/)
+
+<div align="center">
+
+<p align="center">
+  <a href="https://github.com/vinodbavage31?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Projects-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=F85D7F" alt="View all projects"/>
+  </a>
 </p>
 
 </div>
@@ -87,13 +231,9 @@ Open to Data Scientist, ML Engineer, and Python Developer roles
 ## GitHub Analytics
 
 <p align="center">
-<img 
-  width="49%" 
-  src="https://github-readme-stats.vercel.app/api?username=vinodbavage31&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=f85d7f&icon_color=f8d866&text_color=c9d1d9&cache_seconds=1800" 
-  alt="GitHub Stats"
-/>  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=vinodbavage31&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F85D7F&fire=F8D866&currStreakLabel=F85D7F&sideLabels=F85D7F&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub Streak"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vinodbavage31&theme=radical" alt="GitHub Stats"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=vinodbavage31&theme=radical&hide_border=true&background=0D1117&stroke=F85D7F&ring=F85D7F&fire=F8D866&currStreakLabel=F85D7F&sideLabels=F85D7F&currStreakNum=C9D1D9&sideNums=C9D1D9" alt="GitHub Streak"/>
 </p>
-
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=vinodbavage31&bg_color=0d1117&color=f85d7f&line=f8d866&point=c9d1d9&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Graph" />
@@ -109,100 +249,7 @@ Open to Data Scientist, ML Engineer, and Python Developer roles
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%"/>
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-## What I Do
-
-</div>
-
-<table>
-<tr>
-<td width="33%">
-
-### Machine Learning
-- End-to-end ML pipelines
-- Model training & evaluation
-- Feature engineering
-- Hyperparameter tuning
-- Model deployment
-
-</td>
-<td width="33%">
-
-### Data Analysis
-- Exploratory Data Analysis
-- Data visualization
-- Statistical analysis
-- Data preprocessing
-- Insight generation
-
-</td>
-<td width="33%">
-
-### Web Development
-- React applications
-- TypeScript development
-- Responsive UI/UX
-- Modern CSS frameworks
-- Full-stack projects
-
-</td>
-</tr>
-<tr>
-<td width="33%">
-
-### Deep Learning
-- Neural networks
-- CNN, RNN, Transformers
-- Transfer learning
-- Model optimization
-- Computer vision & NLP
-
-</td>
-<td width="33%">
-
-### Python Development
-- Automation scripts
-- Data pipelines
-- API development
-- Backend services
-- Tool building
-
-</td>
-<td width="33%">
-
-### DevOps & Tools
-- Docker containerization
-- Cloud deployment
-- CI/CD pipelines
-- Version control
-- Linux administration
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-## Featured Work
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=F85D7F&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Machine+learning+projects+with+production-ready+code;10%2B+modern+websites+built+with+React+%26+TypeScript;End-to-end+ML+pipelines+from+research+to+deployment;Python+automation+%26+data+analysis+solutions" alt="Featured Work" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/vinodbavage31?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_Projects-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=F85D7F"/>
-  </a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&animation=twinkling" width="100%" alt=""/>
 </p>
 
 </div>
@@ -214,21 +261,21 @@ Open to Data Scientist, ML Engineer, and Python Developer roles
 ## Let's Connect
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=F8D866&center=true&vCenter=true&width=600&lines=Open+to+exciting+opportunities;Let's+build+something+amazing+together!" alt="Connect" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=1000&color=F8D866&center=true&vCenter=true&width=600&lines=Open+to+exciting+opportunities;Let's+build+and+scale+something+together!" alt="Connect" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vinodbavage/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:bavagevinod604@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://vinod-portfolio.pages.dev/">
-    <img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=Firefox&logoColor=white"/>
+  <a href="https://vinod-bavage-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=Firefox&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://instagram.com/vinodbavage">
-    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
 
@@ -248,6 +295,6 @@ Open to Data Scientist, ML Engineer, and Python Developer roles
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" />
+<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg" alt="" />
 
 </div>
